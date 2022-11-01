@@ -8,4 +8,5 @@
 * [Video de sustentación](https://uniandes-my.sharepoint.com/:v:/g/personal/mf_garciam1_uniandes_edu_co/EZFGsoZ11tZNmPtIBVpA4rcBzhhAi8bfQg5G6XMhxYEeYg?e=WgiO4u)
 -----------
 ### Entrega 2 
+* [Arquitectura](Arquitectura2)
 -----------
