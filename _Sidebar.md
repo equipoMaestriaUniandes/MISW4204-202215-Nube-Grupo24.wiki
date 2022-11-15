@@ -20,5 +20,5 @@
 * [Video Sustentación codigo y despliegue](https://uniandes-my.sharepoint.com/:v:/g/personal/dc_perezc1_uniandes_edu_co/EViJyxTdPABGlhu8EZP5Ek0Btrlm9cInc7nkzL4viCYpFQ?e=liPn9G)
 * [Video Sustentación pruebas]()
 * [Documento de Arquitectura, conslusiones y consideraciones]()
-* [Documento Escenario y Pruebas de Estrés API REST y Batch]()
+* [Documento Escenario y Pruebas de Estrés API REST y Batch](https://github.com/equipoMaestriaUniandes/MISW4204-202215-Nube-Grupo24/files/10009384/Documento2.pdf)
 -----------
