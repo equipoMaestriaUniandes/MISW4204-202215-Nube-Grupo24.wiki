@@ -17,7 +17,7 @@
 ### Entrega 3 
 * [Arquitectura](Arquitectura3)
 * [Colección](https://documenter.getpostman.com/view/14474919/2s84LNUsj2#intro)
-* [Video Sustentación codigo y despliegue]()
+* [Video Sustentación codigo y despliegue](https://uniandes-my.sharepoint.com/:v:/g/personal/dc_perezc1_uniandes_edu_co/EViJyxTdPABGlhu8EZP5Ek0Btrlm9cInc7nkzL4viCYpFQ?e=liPn9G)
 * [Video Sustentación pruebas]()
 * [Documento de Arquitectura, conslusiones y consideraciones]()
 * [Documento Escenario y Pruebas de Estrés API REST y Batch]()
