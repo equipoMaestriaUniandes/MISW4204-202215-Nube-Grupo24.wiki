@@ -34,8 +34,8 @@
 * [Arquitectura](Arquitectura5)
 * [Colección](https://documenter.getpostman.com/view/14474919/2s84LNUsj2#intro)
 * [Video Sustentación codigo y despliegue]()
-* [Documento de Arquitectura, conslusiones y consideraciones]()
-* [Documento Escenario y Pruebas de Estrés API REST y Batch]()
+* [Documento de Arquitectura, conslusiones y consideraciones](https://uniandes-my.sharepoint.com/:b:/g/personal/dc_perezc1_uniandes_edu_co/EelrzsFA9DBMkzWDpPO9dGwBg11xT2KCUbXfOO52k8ABQw?e=KMZ5gQ)
+* [Documento Escenario y Pruebas de Estrés API REST y Batch](https://uniandes-my.sharepoint.com/:b:/g/personal/dc_perezc1_uniandes_edu_co/EauOlTgGH8VNknteJ8OjIE8BUGrmW9tlA3K4p82yGNc-cg?e=KdrbCF)
 * [Escenario 1 en jmeter](https://uniandes-my.sharepoint.com/:u:/g/personal/dc_perezc1_uniandes_edu_co/EcPF_SOBK9JNlF9UKrXjhrEBQelKs13-Ap2Hvu9bl_DYtg?e=zdbH2B)
 * [Escenario 2 en jmeter](https://uniandes-my.sharepoint.com/:u:/g/personal/dc_perezc1_uniandes_edu_co/ES5yv3bcBu1ArHLJieDAWRgBP93now20XRGfDo25i-J7yA?e=AI0037)
 -----------
